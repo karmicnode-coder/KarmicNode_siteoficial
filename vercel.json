@@ -2,7 +2,17 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/inicio", "destination": "/index.html" },
+    { "source": "/quem-somos", "destination": "/index.html" },
+    { "source": "/informatica", "destination": "/index.html" },
+    { "source": "/multimedia", "destination": "/index.html" },
+    { "source": "/portfolio", "destination": "/index.html" },
+    { "source": "/contacto", "destination": "/index.html" },
+    { "source": "/faq", "destination": "/index.html" },
+    { "source": "/privacidade", "destination": "/index.html" },
+    { "source": "/termos", "destination": "/index.html" },
+    { "source": "/cookies", "destination": "/index.html" }
   ],
   "headers": [
     {
